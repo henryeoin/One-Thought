@@ -5,15 +5,15 @@
 @import "nativewind/theme";
 
 @theme {
-    --color-background: #fff9e3;
-    --color-foreground: #081126;
-    --color-card: #fff8e7;
-    --color-muted: #f6eecf;
-    --color-muted-foreground: rgba(0, 0, 0, 0.6);
-    --color-primary: #081126;
-    --color-accent: #ea7a53;
-    --color-border: rgba(0, 0, 0, 0.1);
-    --color-success: #16a34a;
+    --color-background: #f4f7ef;
+    --color-foreground: #173b2c;
+    --color-card: #ffffff;
+    --color-muted: #e8eee2;
+    --color-muted-foreground: #718075;
+    --color-primary: #173b2c;
+    --color-accent: #c5d873;
+    --color-border: rgba(23, 59, 44, 0.12);
+    --color-success: #3d8b5b;
     --color-destructive: #dc2626;
     --color-subscription: #8fd1bd;
 

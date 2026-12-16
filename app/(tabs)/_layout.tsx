@@ -13,7 +13,7 @@ const TabLayout = () => {
         return (
             <View className= "tabs-icon">
                 <View className={clsx('tabs-pill', focused && 'tabs-active')}>
-                    <Image source={icon} resizeMode="contain" className="tabs-glyph"/>
+                    <Image source={icon} resizeMode="contain" className="tabs-glyph" style={{ width: 24, height: 24 }}/>
                 </View>
 
             </View>
